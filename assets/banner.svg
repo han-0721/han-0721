@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 1040 260" width="1040" height="260" role="img" aria-labelledby="title">
+<title id="title">Jason Men · LLM Inference and Computer Vision</title>
+<defs>
+  <linearGradient id="sky" x2="1" y2=".35"><stop stop-color="#081426"/><stop offset=".64" stop-color="#102748"/><stop offset="1" stop-color="#063546"/></linearGradient>
+  <linearGradient id="glass" x2=".2" y2="1"><stop stop-color="#24609f"/><stop offset="1" stop-color="#0b203f"/></linearGradient>
+  <linearGradient id="rim"><stop stop-color="#4f92ff"/><stop offset=".55" stop-color="#47d5ff"/><stop offset="1" stop-color="#79ffe6"/></linearGradient>
+  <linearGradient id="fade"><stop stop-color="white" stop-opacity="0"/><stop offset="1" stop-color="white"/></linearGradient>
+  <mask id="m"><rect x="425" width="550" height="260" fill="url(#fade)"/></mask>
+  <pattern id="dust" width="22" height="22" patternUnits="userSpaceOnUse"><circle cx="4" cy="4" r="1" fill="#8cdaff" opacity=".4"/></pattern>
+  <pattern id="grid" width="40" height="20" patternUnits="userSpaceOnUse"><path d="M0 10 20 0 40 10 20 20Z" stroke="#8adfff" stroke-opacity=".43" stroke-width=".8" fill="none"/></pattern>
+  <g id="layer">
+    <path d="M-120 0v8l120 60 120-60V0" fill="#103365" stroke="url(#rim)" stroke-width="1.4"/>
+    <path d="M0 60v8l120-60V0Z" fill="#2dbdd2" opacity=".45"/>
+    <path d="M-120 0 0-60 120 0 0 60Z" fill="url(#glass)" stroke="url(#rim)" stroke-width="2"/>
+    <path d="M-120 0 0-60 120 0 0 60Z" fill="url(#grid)"/>
+  </g>
+  <path id="cell" d="M-20 0 0-10 20 0 0 10Z"/>
+  <g id="trace" stroke="url(#rim)" fill="none" stroke-width="1.3">
+    <path d="M505 199h102l65-33h44M570 220h57l66-33h49M522 73h80l56 28h53M637 37l40 20h55M888 99h50l41-21h80M916 135h58l46 23h31M902 158l93 47h62"/>
+  </g>
+  <style>
+    @media (prefers-reduced-motion:no-preference){
+      .pulse{animation:blink 1.3s steps(2,end) infinite}
+      .signals{animation:flow 6s linear infinite}
+      .pixels{animation:light 3s ease-in-out infinite alternate}
+      @keyframes flow{to{stroke-dashoffset:-340}}
+      @keyframes blink{50%{opacity:0}}
+      @keyframes light{from{opacity:.45}to{opacity:1}}
+    }
+  </style>
+</defs>
+<rect width="1040" height="260" rx="18" fill="url(#sky)"/>
+<rect width="1040" height="260" fill="url(#dust)" mask="url(#m)"/>
+<use xlink:href="#trace" opacity=".27"/><use xlink:href="#trace" class="signals" stroke-dasharray="20 150"/>
+<g fill="#71e5fa"><circle cx="607" cy="199" r="3"/><circle cx="602" cy="73" r="3"/><circle cx="974" cy="135" r="3"/><circle cx="979" cy="78" r="3"/><circle cx="677" cy="57" r="3"/></g>
+<g transform="translate(809 85)">
+  <use xlink:href="#layer" y="83" opacity=".69"/>
+  <use xlink:href="#layer" y="42" opacity=".9"/>
+  <use xlink:href="#layer"/>
+  <g fill="#44e4da" class="pixels">
+    <use xlink:href="#cell" x="-60"/><use xlink:href="#cell" x="-20" y="-20"/><use xlink:href="#cell" x="20"/><use xlink:href="#cell" x="60" y="-20"/>
+  </g>
+  <g fill="#4e94ff"><use xlink:href="#cell" x="-20" y="20"/><use xlink:href="#cell" x="40" y="10"/><use xlink:href="#cell" x="0" y="-30"/></g>
+  <use xlink:href="#cell" y="-10" fill="#d2fffc"/>
+  <path d="M-120 0v84M0 60v83M120 0v84" stroke="#8aeaff" stroke-dasharray="3 4"/>
+  <g fill="#abfffa"><circle cx="-120" r="3"/><circle cx="120" r="3"/><circle cy="60" r="3"/><circle cy="143" r="3"/></g>
+</g>
+<g font-family="Segoe UI,Arial,sans-serif">
+  <text x="55" y="65" fill="#65eddb" font-size="21" font-family="Consolas,monospace" letter-spacing="1.3">&gt; han-0721<tspan class="pulse">_</tspan></text>
+  <text x="50" y="151" font-weight="700" fill="#f5fbff" font-size="80" letter-spacing="-3">Jason Men</text>
+  <text x="55" y="205" fill="#bcd8ee" font-size="26" letter-spacing=".4">LLM Inference <tspan fill="#65eddb"> / </tspan> Computer Vision</text>
+</g>
+</svg>

@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 132" width="480" height="132">
+<title>ODTHDR · Illustration of a sunset over mountains</title>
+<defs>
+<clipPath id="frame"><rect width="480" height="132" rx="12"/></clipPath>
+<linearGradient id="sky" x2="0" y2="1"><stop stop-color="#273f86"/><stop offset=".55" stop-color="#ee8e79"/><stop offset="1" stop-color="#ffd492"/></linearGradient>
+<linearGradient id="shade"><stop stop-color="#0a1b32"/><stop offset=".40" stop-color="#0a1b32"/><stop offset=".75" stop-color="#0a1b32" stop-opacity="0"/></linearGradient>
+</defs>
+<g clip-path="url(#frame)">
+<rect width="480" height="132" fill="url(#sky)"/>
+<circle cx="368" cy="63" r="53" fill="#ffc89a" opacity=".13"/><circle cx="368" cy="63" r="38" fill="#ffd796" opacity=".25"/><circle cx="368" cy="63" r="26" fill="#fff2bf"/>
+<path fill="#ffcca3" opacity=".8" d="M274 52h96l-87 3zM372 42h94l-75 2zM311 66h114l-102 2z"/>
+<path fill="#986486" d="M175 83 245 38 294 72 319 55 373 88 441 46 480 65V132H175Z"/>
+<path fill="#544d81" d="M185 60 246 92 295 64 333 87 349 81 381 98 440 70 480 54V132H185Z"/>
+<path fill="#253664" d="M188 53 248 70 269 82 297 79 376 114 435 94 480 73V132H188Z"/>
+<path fill="#102343" d="M183 63 237 101 280 92 361 123 423 106 455 92 480 91V132H183Z"/>
+<rect width="480" height="132" fill="url(#shade)"/></g>
+<g font-family="Segoe UI, Arial, sans-serif"><text x="23" y="63" font-weight="bold" font-size="33" letter-spacing="-1" fill="#f4fcff">ODTHDR</text><text x="25" y="91" font-size="15" letter-spacing="2.5" fill="#ffc5a4">HDR IMAGING</text></g>
+</svg>

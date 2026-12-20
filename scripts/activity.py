@@ -23,7 +23,7 @@ for x, value, title in [(34, sum(counts), "Contributions"), (252, sum(n > 0 for 
     labels.append(f'<text x="{x}" y="69" font-size="44" font-weight="700" fill="#f3faff">{value}</text>')
     labels.append(f'<text x="{x}" y="102" font-size="19" fill="#acc6db">{title}</text>')
 Path("dist/activity.svg").write_text(f"""<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1040 138" width="1040" height="138">
-<title>Past year: {sum(counts)} contributions over {sum(n > 0 for n in counts)} active days. Longest streak: {best} days.</title>
+<title>Past year: {sum(counts)} contributions over {sum(n > 0 for n in counts)} active days. Longest streak: {best} day{'s' if best != 1 else ''}.</title>
 <rect width="1040" height="138" rx="17" fill="#0b192e"/>
 <g font-family="Segoe UI,Arial,sans-serif">{''.join(labels)}
 <text x="650" y="32" font-size="15" fill="#9fbdd3" letter-spacing="2">WEEKLY ACTIVITY</text></g>

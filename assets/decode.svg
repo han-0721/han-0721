@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 132" width="480" height="132">
+<title>DecodeLab · Reusing key and value vectors</title>
+<defs><linearGradient id="bg"><stop stop-color="#0a1b32"/><stop offset="1" stop-color="#143b57"/></linearGradient></defs>
+<rect width="480" height="132" rx="12" fill="url(#bg)"/>
+<g font-family="Segoe UI, Arial, sans-serif" fill="#f4fcff">
+<text x="23" y="63" font-weight="bold" font-size="33" letter-spacing="-1">DecodeLab</text>
+<text x="25" y="91" font-size="15" letter-spacing="2.5" fill="#76e6f2">KV CACHE</text>
+<g font-size="16" font-weight="bold" fill="#9cbbd8"><text x="229" y="57">K</text><text x="229" y="91">V</text></g></g>
+<g fill="#3386c8">
+<g transform="translate(252 36)" opacity="0.46" fill="#47b3ff"><rect width="26" height="26" rx="5"/><rect y="34" width="26" height="26" rx="5"/></g>
+<g transform="translate(285 36)" opacity="0.5650000000000001" fill="#47b3ff"><rect width="26" height="26" rx="5"/><rect y="34" width="26" height="26" rx="5"/></g>
+<g transform="translate(318 36)" opacity="0.67" fill="#47b3ff"><rect width="26" height="26" rx="5"/><rect y="34" width="26" height="26" rx="5"/></g>
+<g transform="translate(351 36)" opacity="0.775" fill="#47b3ff"><rect width="26" height="26" rx="5"/><rect y="34" width="26" height="26" rx="5"/></g>
+<g transform="translate(384 36)" opacity="0.88" fill="#47b3ff"><rect width="26" height="26" rx="5"/><rect y="34" width="26" height="26" rx="5"/></g>
+<g transform="translate(417 36)" opacity="0.9850000000000001" fill="#52f3d5"><rect width="26" height="26" rx="5"/><rect y="34" width="26" height="26" rx="5"/></g>
+</g>
+<path d="M255 28v-5h154v5M255 104v5h154v-5" stroke="#73accb" fill="none"/>
+<path d="M431 14v13m-5-5 5 5 5-5" stroke="#5df3dc" stroke-width="2" fill="none"/>
+</svg>
