@@ -1,11 +1,11 @@
-name: Profile snake
+name: Profile activity
 on:
   schedule:
     - cron: '27 1 * * *'
   workflow_dispatch:
   push:
     branches: [main]
-    paths: ['.github/workflows/snake.yml']
+    paths: ['.github/workflows/snake.yml', 'scripts/activity.py']
 
 permissions:
   contents: write
@@ -27,6 +27,13 @@ jobs:
       - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4
         with:
           path: publish
+      - name: Draw weekly activity and totals
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh api graphql -f login="$GITHUB_REPOSITORY_OWNER" \
+            -f query='query($login:String!){user(login:$login){contributionsCollection{contributionCalendar{weeks{contributionDays{contributionCount}}}}}}' \
+            | python3 publish/scripts/activity.py
       - name: Update the output branch only when the images change
         working-directory: publish
         run: |
@@ -36,8 +43,8 @@ jobs:
           else
             git switch --orphan output
           fi
-          cp ../dist/snake{,-dark}.svg .
-          git add snake.svg snake-dark.svg
+          cp ../dist/{snake,snake-dark,activity}.svg .
+          git add snake.svg snake-dark.svg activity.svg
           git diff --staged --quiet && exit 0
           git config user.name 'github-actions[bot]'
           git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
