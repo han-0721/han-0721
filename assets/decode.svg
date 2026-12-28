@@ -1,19 +1,30 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 132" width="480" height="132">
-<title>DecodeLab · Reusing key and value vectors</title>
-<defs><linearGradient id="bg"><stop stop-color="#0a1b32"/><stop offset="1" stop-color="#143b57"/></linearGradient></defs>
-<rect width="480" height="132" rx="12" fill="url(#bg)"/>
-<g font-family="Segoe UI, Arial, sans-serif" fill="#f4fcff">
-<text x="23" y="63" font-weight="bold" font-size="33" letter-spacing="-1">DecodeLab</text>
-<text x="25" y="91" font-size="15" letter-spacing="2.5" fill="#76e6f2">KV CACHE</text>
-<g font-size="16" font-weight="bold" fill="#9cbbd8"><text x="229" y="57">K</text><text x="229" y="91">V</text></g></g>
-<g fill="#3386c8">
-<g transform="translate(252 36)" opacity="0.46" fill="#47b3ff"><rect width="26" height="26" rx="5"/><rect y="34" width="26" height="26" rx="5"/></g>
-<g transform="translate(285 36)" opacity="0.5650000000000001" fill="#47b3ff"><rect width="26" height="26" rx="5"/><rect y="34" width="26" height="26" rx="5"/></g>
-<g transform="translate(318 36)" opacity="0.67" fill="#47b3ff"><rect width="26" height="26" rx="5"/><rect y="34" width="26" height="26" rx="5"/></g>
-<g transform="translate(351 36)" opacity="0.775" fill="#47b3ff"><rect width="26" height="26" rx="5"/><rect y="34" width="26" height="26" rx="5"/></g>
-<g transform="translate(384 36)" opacity="0.88" fill="#47b3ff"><rect width="26" height="26" rx="5"/><rect y="34" width="26" height="26" rx="5"/></g>
-<g transform="translate(417 36)" opacity="0.9850000000000001" fill="#52f3d5"><rect width="26" height="26" rx="5"/><rect y="34" width="26" height="26" rx="5"/></g>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="320" height="176" viewBox="0 0 320 176">
+<title>DecodeLab · Layers of cached keys and values</title>
+<defs>
+  <linearGradient id="bg" x2="1" y2="1"><stop stop-color="#101b40"/><stop offset="1" stop-color="#134e68"/></linearGradient>
+  <linearGradient id="edge"><stop stop-color="#6491ff"/><stop offset="1" stop-color="#6affed"/></linearGradient>
+  <pattern id="dots" width="16" height="16" patternUnits="userSpaceOnUse"><circle cx="8" cy="8" r="1" fill="#89dfff" opacity=".32"/></pattern>
+  <g id="block">
+    <path d="M-86 0v10l86 42 86-42V0" stroke="url(#edge)" stroke-width="2" fill="#173466"/>
+    <path d="M0 42v10l86-42V0Z" fill="#63e6ee" opacity=".55"/>
+    <path d="M-86 0 0-42 86 0 0 42Z" stroke="url(#edge)" stroke-width="2.5" fill="#1d5183"/>
+  </g>
+  <path id="tile" d="M-18 0 0-9 18 0 0 9Z"/>
+</defs>
+<rect width="320" height="176" rx="20" fill="url(#bg)"/>
+<rect width="320" height="176" rx="20" fill="url(#dots)"/>
+<g stroke="#71d9ff" stroke-width="2" fill="none" opacity=".65">
+  <path d="M0 40h45l55 27M0 134h45l61-30M262 49l-50 24m32 29 41 20h35M0 95h52l27-13M245 84h75"/>
 </g>
-<path d="M255 28v-5h154v5M255 104v5h154v-5" stroke="#73accb" fill="none"/>
-<path d="M431 14v13m-5-5 5 5 5-5" stroke="#5df3dc" stroke-width="2" fill="none"/>
+<g fill="#86f6ef"><circle cx="45" cy="40" r="4"/><circle cx="45" cy="134" r="4"/><circle cx="262" cy="49" r="4"/><circle cx="285" cy="122" r="4"/></g>
+<g transform="translate(160 58)">
+  <use xlink:href="#block" y="48" opacity=".72"/>
+  <use xlink:href="#block" y="24"/>
+  <use xlink:href="#block"/>
+  <g fill="#538cf7"><use xlink:href="#tile" x="-40"/><use xlink:href="#tile" x="-20" y="-10"/><use xlink:href="#tile" y="-20"/></g>
+  <g fill="#58e2df"><use xlink:href="#tile" x="-20" y="10"/><use xlink:href="#tile"/><use xlink:href="#tile" x="20" y="-10"/></g>
+  <g fill="#c7fff2"><use xlink:href="#tile" y="20"/><use xlink:href="#tile" x="20" y="10"/></g>
+  <path d="M40-21V0" stroke-dasharray="4 3" stroke="#fff"/>
+  <use xlink:href="#tile" x="40" y="-21" fill="#fff"/>
+</g>
 </svg>
